@@ -1,4 +1,4 @@
-# RIFE 4.25 Lite — Anime 2x Interpolation (VapourSynth + TensorRT)
+# RIFE 4.25 Lite — strongest pure-quality daily driver!
 
 Real-time **2x (`24 → 48 fps`)** anime frame interpolation powered by **RIFE 4.25 Lite (`ModelID = 4251`)** on **mpv + VapourSynth + TensorRT**, tuned for **0 dropped frames** on laptop GPUs (verified on **MSI GF76 11UE**: i7-11800H 8P/16T + 75W 6 GB RTX 3060 Laptop with `vo=gpu-next`, `hwdec=no`, and `Anime4K`).
 
